@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:48:03.654445+00:00",
+  "generated_at": "2026-11-30T09:02:54.159688+00:00",
   "last_ais_message_at": "2026-11-29T11:55:13.370978+00:00",
   "closure_start": "2026-02-28",
   "days_in_closure": 275,
@@ -10,7 +10,7 @@
     "commodity": "brent",
     "price_usd": 91.8,
     "as_of_date": "2026-11-24",
-    "fetched_at": "2026-11-30 04:52:03"
+    "fetched_at": "2026-11-30 08:52:03"
   },
   "straits": {
     "hormuz": {
@@ -19,7 +19,7 @@
     },
     "singapore": {
       "vessels_underway_24h": 1253,
-      "last_ais_message_at": "2026-11-30T08:46:25.273288+00:00"
+      "last_ais_message_at": "2026-11-30T09:01:26.895820+00:00"
     }
   },
   "note": "dwt_throughput_pct is an AIS-transit-count proxy, not measured tonnage"
