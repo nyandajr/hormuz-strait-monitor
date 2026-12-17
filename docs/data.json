@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:48:45.469017+00:00",
+  "generated_at": "2026-12-17T01:03:50.061405+00:00",
   "last_ais_message_at": "2026-12-10T12:18:44.947610+00:00",
   "closure_start": "2026-02-28",
   "days_in_closure": 292,
@@ -8,9 +8,9 @@
   "dwt_throughput_pct": 0.0,
   "brent_crude": {
     "commodity": "brent",
-    "price_usd": 101.36,
-    "as_of_date": "2026-12-08",
-    "fetched_at": "2026-12-16 20:52:05"
+    "price_usd": 83.33,
+    "as_of_date": "2026-12-15",
+    "fetched_at": "2026-12-17 00:52:03"
   },
   "straits": {
     "hormuz": {
@@ -18,8 +18,8 @@
       "last_ais_message_at": "2026-12-10T12:18:44.947610+00:00"
     },
     "singapore": {
-      "vessels_underway_24h": 1224,
-      "last_ais_message_at": "2026-12-17T00:46:46.294122+00:00"
+      "vessels_underway_24h": 1225,
+      "last_ais_message_at": "2026-12-17T01:01:50.708907+00:00"
     }
   },
   "note": "dwt_throughput_pct is an AIS-transit-count proxy, not measured tonnage"
