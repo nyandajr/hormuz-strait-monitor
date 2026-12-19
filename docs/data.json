@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:48:50.448967+00:00",
+  "generated_at": "2026-12-19T17:03:55.369483+00:00",
   "last_ais_message_at": "2026-12-19T05:06:00.067129+00:00",
   "closure_start": "2026-02-28",
   "days_in_closure": 294,
@@ -10,7 +10,7 @@
     "commodity": "brent",
     "price_usd": 83.33,
     "as_of_date": "2026-12-15",
-    "fetched_at": "2026-12-19 12:52:03"
+    "fetched_at": "2026-12-19 16:52:03"
   },
   "straits": {
     "hormuz": {
@@ -18,7 +18,7 @@
       "last_ais_message_at": "2026-12-19T05:06:00.067129+00:00"
     },
     "singapore": {
-      "vessels_underway_24h": 1106,
+      "vessels_underway_24h": 1097,
       "last_ais_message_at": "2026-12-19T14:14:19.508201+00:00"
     }
   },
