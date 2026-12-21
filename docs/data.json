@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:06:09.163359+00:00",
+  "generated_at": "2026-12-21T04:24:56.083913+00:00",
   "last_ais_message_at": "2026-12-19T05:06:00.067129+00:00",
   "closure_start": "2026-02-28",
   "days_in_closure": 296,
@@ -18,8 +18,8 @@
       "last_ais_message_at": "2026-12-19T05:06:00.067129+00:00"
     },
     "singapore": {
-      "vessels_underway_24h": 1116,
-      "last_ais_message_at": "2026-12-21T04:03:45.255576+00:00"
+      "vessels_underway_24h": 1123,
+      "last_ais_message_at": "2026-12-21T04:21:08.768747+00:00"
     }
   },
   "note": "dwt_throughput_pct is an AIS-transit-count proxy, not measured tonnage"
