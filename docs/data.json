@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:18:57.786651+00:00",
+  "generated_at": "2026-12-21T14:33:48.368075+00:00",
   "last_ais_message_at": "2026-12-19T05:06:00.067129+00:00",
   "closure_start": "2026-02-28",
   "days_in_closure": 296,
@@ -18,7 +18,7 @@
       "last_ais_message_at": "2026-12-19T05:06:00.067129+00:00"
     },
     "singapore": {
-      "vessels_underway_24h": 1179,
+      "vessels_underway_24h": 1180,
       "last_ais_message_at": "2026-12-21T14:16:23.166024+00:00"
     }
   },
