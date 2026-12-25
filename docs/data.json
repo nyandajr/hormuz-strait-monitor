@@ -1,17 +1,12 @@
 {
-  "generated_at": "2026-12-25T11:49:00.311007+00:00",
+  "generated_at": "2026-12-25T12:04:00.179861+00:00",
   "last_ais_message_at": "2026-12-22T05:35:26.373647+00:00",
   "closure_start": "2026-02-28",
   "days_in_closure": 300,
   "vessels_underway_24h": 0,
   "baseline_daily_transits": 90,
   "dwt_throughput_pct": 0.0,
-  "brent_crude": {
-    "commodity": "brent",
-    "price_usd": 93.05,
-    "as_of_date": "2026-12-22",
-    "fetched_at": "2026-12-25 08:52:04"
-  },
+  "brent_crude": null,
   "straits": {
     "hormuz": {
       "vessels_underway_24h": 0,
