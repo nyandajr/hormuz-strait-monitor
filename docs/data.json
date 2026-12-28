@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:48:59.612836+00:00",
+  "generated_at": "2026-12-28T13:03:59.198389+00:00",
   "last_ais_message_at": "2026-12-22T05:35:26.373647+00:00",
   "closure_start": "2026-02-28",
   "days_in_closure": 303,
@@ -10,7 +10,7 @@
     "commodity": "brent",
     "price_usd": 93.05,
     "as_of_date": "2026-12-22",
-    "fetched_at": "2026-12-28 08:52:04"
+    "fetched_at": "2026-12-28 12:52:04"
   },
   "straits": {
     "hormuz": {
